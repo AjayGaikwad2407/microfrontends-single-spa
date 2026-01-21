@@ -10,6 +10,9 @@
       "routing": [
         {
           "paths": ["/_content/:path*"]
+        },
+        {
+          "paths": ["/:path*"]
         }
       ]
     }
