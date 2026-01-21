@@ -9,7 +9,7 @@
     "single-spa-content-microfrontend": {
       "routing": [
         {
-          "paths": ["/", "/*"]
+          "paths": ["/_content/:path*"]
         }
       ]
     }
